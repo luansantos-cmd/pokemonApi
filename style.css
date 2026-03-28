@@ -1,0 +1,132 @@
+body {
+    background: rgb(77, 9, 22);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh; 
+    color: white;
+}
+
+.container {
+    background: #000000;
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+}
+
+/* tipo dos pokemon que muda a cor do container*/
+.fire {
+    background: #f08030;
+}
+
+.water {
+    background: #6890f0;
+}
+
+.electric {
+    background: #f8d030;
+    color: black;
+}
+
+.grass {
+    background: #78c850;
+}
+
+.poison {
+    background: #a040a0;
+}
+
+.flying {
+    background: #a890f0;
+}
+
+.bug {
+    background: #a8b820;
+}
+
+.normal {
+    background: #a8a878;
+}
+
+.ground {
+    background: #e0c068;
+}
+
+.fairy {
+    background: #ee99ac;
+}
+
+.fighting {
+    background: #c03028;
+}
+
+.psychic {
+    background: #f85888;
+}
+
+.rock {
+    background: #b8a038;
+}
+
+.ghost {
+    background: #705898;
+}
+
+.ice {
+    background: #98d8d8;
+}
+
+.dragon {
+    background: #7038f8;
+}
+
+.dark {
+    background: #705848;
+}
+
+.steel {
+    background: #b8b8d0;
+}
+
+/**/
+
+input {
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: crimson;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: red;
+}
+
+img {
+    width: 300px;
+    margin-top: 1px;
+}
+span {
+    background: crimson;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin: 5px;
+    display: inline-block;
+}
+
+.stats {
+    margin-top: 15px;
+    text-align: left;
+}
